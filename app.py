@@ -11,7 +11,6 @@ from sklearn.exceptions import InconsistentVersionWarning
 from sklearn.metrics import accuracy_score, f1_score
 from sklearn.model_selection import train_test_split
 
-%%writefile app.py
 st.set_page_config(
     page_title="Jaya Jaya Institut - Prediksi Dropout Siswa",
     page_icon="🎓",
